@@ -21,6 +21,6 @@ export const createClientConfig: CreateClientConfig = (baseConfig) => ({
     if (response.ok) return response;
 
     const json = await response.json();
-    throw new Error('oops', { cause: json });
+    throw new Error('Something went wrong', { cause: json });
   },
 });
