@@ -1,0 +1,9 @@
+.vscode/
+
+# deps
+node_modules/
+
+sdk
+openapi.json
+
+scratch.ts

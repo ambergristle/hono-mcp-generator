@@ -1,0 +1,19 @@
+{
+  "name": "hono-mcp",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "client:gen": "bun run scrips/generate-spec && bun run openapi-ts"
+  },
+  "dependencies": {
+    "@hono/mcp": "^0.1.1",
+    "@hono/zod-openapi": "^1.1.0",
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "hono": "^4.9.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.0",
+    "@hey-api/openapi-ts": "^0.80.5",
+    "@types/bun": "latest",
+    "typescript": "^5.9.2"
+  }
+}
