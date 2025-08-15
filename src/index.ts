@@ -1,5 +1,5 @@
 import { createRoute, OpenAPIHono, z } from '@hono/zod-openapi';
-import mcpApp from '../sdk/mcp.gen';
+// import mcpApp from '../sdk/mcp.gen';
 
 const ZParams = z.object({
   id: z
@@ -29,7 +29,7 @@ const ZUser = z
   .openapi('User');
 
 const route = createRoute({
-  description: 'Retrieve the user',
+  description: 'Get User',
   method: 'get',
   path: '/users/{id}',
   request: {
@@ -54,17 +54,17 @@ app.openapi(route, (c) => {
   return c.json({
     id: id,
     age: 20,
-    name: 'Ultra-man',
+    name: 'John Doe',
   });
 });
 
-app.route('/mcp', mcpApp);
+// app.route('/mcp', mcpApp);
 
 app.doc('/docs', {
   openapi: '3.0.0',
   info: {
     version: '1.0.0',
-    title: 'My API',
+    title: 'Generated MCP Demo',
   },
 });
 

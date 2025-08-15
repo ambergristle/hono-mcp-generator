@@ -2,7 +2,8 @@
   "name": "hono-mcp",
   "scripts": {
     "dev": "bun run --hot src/index.ts",
-    "client:gen": "bun run scrips/generate-spec && bun run openapi-ts"
+    "client:gen": "bun run scripts/generate-spec.ts && bun run openapi-ts",
+    "mcp:inspector": "bunx @modelcontextprotocol/inspector"
   },
   "dependencies": {
     "@hono/mcp": "^0.1.1",
